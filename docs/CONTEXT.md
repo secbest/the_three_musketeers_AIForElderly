@@ -22,7 +22,13 @@ NYP x Alibaba Cloud Hackathon, technical track (Thu 4 Mar 2027 @ NYP). Teams of 
 5. Coordinate across organisations: split multi-part cases and keep everyone in step.
 6. Track to resolution: sent, acknowledged, resolved; escalate when stalled.
 
-**Optional ideas:** Multilingual voice/message intake summarised by Qwen, agent that drafts/sends/chases referrals, coordinator view of open cases, human-checkable explanations.
+**Optional ideas (team picks and priority):**
+- High priority:
+  - Multilingual intake: voice notes or messages in any language, understood and summarised by Qwen.
+  - Referral agent: drafts the referral, sends it, and chases organisations that have not acknowledged it.
+- Low priority (keep lightweight, build only what the required functions already need):
+  - Coordinator view of open cases, their urgency and who is holding them up.
+  - Human-checkable explanations: which signals led to the urgency rating.
 
 **Considerations:** Dignity and consent, false alarms vs missed cases, humans in the loop, when the AI is wrong (misreads, merging two people).
 
